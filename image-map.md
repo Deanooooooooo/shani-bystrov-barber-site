@@ -78,3 +78,10 @@ No complete public staff roster was found in the accessible source material. Sea
 - Unused: `studio24-272649.jpeg` and `studio24-272651.jpeg` because they repeat the same chair/interior subject and made the page feel random/crowded when forced into service/gallery grids.
 - No image inside the service grid. Services remain text/icon cards so no oversized chair crop competes with the copy.
 - No testimonial cards unless real reviewer names/text are independently verified. Use Studio24/Google Maps booking/review CTAs only.
+
+## Review/testimonial sources
+
+- Google Maps public UI was manually checked, but the current unauthenticated session exposed only a limited Maps view without full review text.
+- Public review mirror checked: `https://mybulgariacenter.com/brsnarski-salon/sofiia/shani-bystrov-barber/`; it lists reviewer names/initials and testimonial text for SHANI BYSTROV - BARBER.
+- Selected 4 short, specific testimonials from real named/initialed clients: М. Ж., N. T., В. Б., A. A.
+- No star visuals or review counts used on the public site.
