@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://deanooooooooo.github.io/shani-bystrov-barber-site/sitemap.xml
